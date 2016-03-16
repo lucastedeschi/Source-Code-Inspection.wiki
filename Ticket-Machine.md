@@ -1,6 +1,3 @@
-<p>
-    Ticket Machine - Inspeção
-</p>
 <h1>
     1 Engenharia de Requisitos
 </h1>
@@ -43,7 +40,7 @@
     1.2 Diagrama dos Casos de Uso
 </h2>
 <p align="center">
-    <img width="262" height="239" src="file:///C:/Users/414061~1.MAC/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif"/>
+    <img width="262" height="239" src="http://i.imgur.com/MScVTmx.png"/>
 </p>
 <h2>
     1.3 Especificação dos Casos de Uso
@@ -723,7 +720,7 @@
     1.4.1 Tela principal
 </h3>
 <p align="center">
-    <img width="223" height="186" src="file:///C:/Users/414061~1.MAC/AppData/Local/Temp/msohtmlclip1/01/clip_image004.gif"/>
+    <img width="223" height="186" src="http://i.imgur.com/XYiEEwX.png"/>
 </p>
 <h1>
     2 Projeto Orientado a Objetos
@@ -732,31 +729,31 @@
     2.1 Diagrama de Classes Principal
 </h2>
 <p align="center">
-    <img width="566" height="287" src="file:///C:/Users/414061~1.MAC/AppData/Local/Temp/msohtmlclip1/01/clip_image006.gif"/>
+    <img width="566" height="287" src="http://i.imgur.com/pFPLKC7.png"/>
 </p>
 <h2>
     2.2 Diagrama de Classes de interação
 </h2>
 <p align="center">
-    <img width="403" height="99" src="file:///C:/Users/414061~1.MAC/AppData/Local/Temp/msohtmlclip1/01/clip_image008.gif"/>
+    <img width="403" height="99" src="http://i.imgur.com/WJih6si.png"/>
 </p>
 <h2>
     2.3 Diagrama de Seqüência – Inserir dinheiro
 </h2>
 <p align="center">
-    <img width="444" height="201" src="file:///C:/Users/414061~1.MAC/AppData/Local/Temp/msohtmlclip1/01/clip_image010.gif"/>
+    <img width="444" height="201" src="http://i.imgur.com/mlBL6c8.png"/>
 </p>
 <h2>
     2.4 Diagrama de Seqüência – Solicitar bilhete
 </h2>
 <p align="center">
-    <img width="444" height="207" src="file:///C:/Users/414061~1.MAC/AppData/Local/Temp/msohtmlclip1/01/clip_image012.gif"/>
+    <img width="444" height="207" src="http://i.imgur.com/Aesc9We.png"/>
 </p>
 <h2>
     2.5 Diagrama de Seqüência – Solicitar troco
 </h2>
 <p align="center">
-    <img width="759" height="223" src="file:///C:/Users/414061~1.MAC/AppData/Local/Temp/msohtmlclip1/01/clip_image014.gif"/>
+    <img width="759" height="223" src="http://i.imgur.com/xtLmKsH.png"/>
 </p>
 <p>
     É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
