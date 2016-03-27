@@ -230,12 +230,12 @@
                 </p>
             </td>
         </tr>
-        <tr>
+<tr>
             <td width="288" valign="top">
             </td>
             <td width="288" valign="top">
                 <p>
-                    5. O Sistema informa que a nota de papel-moeda foi aceita.
+                    5. O Sistema soma o valor ao total de dinheiro coletado durante sua operação.
                 </p>
             </td>
         </tr>
@@ -244,7 +244,16 @@
             </td>
             <td width="288" valign="top">
                 <p>
-                    6. O sistema informa o saldo atual. Caso de Uso é encerrado.
+                    6. O Sistema informa que a nota de papel-moeda foi aceita.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="288" valign="top">
+            </td>
+            <td width="288" valign="top">
+                <p>
+                    7. O sistema informa o saldo atual. Caso de Uso é encerrado.
                 </p>
             </td>
         </tr>
