@@ -3,7 +3,7 @@
 </h1>
 <p>
     As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a
-    passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
+    passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação, desde o seu início de funcionamento, e de todos os usuários da máquina.
 </p>
 <h2>
     1.1 Catálogo dos Atores
@@ -766,11 +766,4 @@
 </p>
 <p>
     É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
-</p>
-<h1>
-    3 Inspeção
-</h1>
-<p>
-    Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria
-    (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 </p>
