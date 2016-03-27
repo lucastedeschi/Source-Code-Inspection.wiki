@@ -693,12 +693,12 @@
             <td width="288" valign="top">
             </td>
         </tr>
-        <tr>
+<tr>
             <td width="288" valign="top">
             </td>
             <td width="288" valign="top">
                 <p>
-                    2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
+                    2. O Sistema verifica se o saldo é zero.
                 </p>
             </td>
         </tr>
@@ -707,7 +707,7 @@
             </td>
             <td width="288" valign="top">
                 <p>
-                    3. O Sistema zera o valor do saldo.
+                    3. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
                 </p>
             </td>
         </tr>
@@ -716,7 +716,16 @@
             </td>
             <td width="288" valign="top">
                 <p>
-                    3. O sistema informa o saldo atual. Caso de Uso é encerrado.
+                    4. O Sistema zera o valor do saldo.
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td width="288" valign="top">
+            </td>
+            <td width="288" valign="top">
+                <p>
+                    5. O sistema informa o saldo atual. Caso de Uso é encerrado.
                 </p>
             </td>
         </tr>
